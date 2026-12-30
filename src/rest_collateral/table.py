@@ -9,16 +9,19 @@ def main():
     L = ["# Collateral table", "",
          "Generated. Do not edit by hand. Smoke-level at n=32 per benchmark.",
          "Image-accuracy delta only; text accuracy and RER not interpretable.", "",
-         "| Model | Benchmark | Baseline | Top5 | Delta | n | Status |",
-         "|---|---|---|---|---|---|---|"]
+         "| Set | Model | Intervention | Baseline | Post | Delta | Count change | n | Status |",
+         "|---|---|---|---|---|---|---|---|---|"]
     for m in ("rest_7b", "rest_3b"):
-        for b in ("arc", "gsm_symbolic", "mmlu", "soebench"):
+        L.append(f"| consistent_internal | {m} | top5_ablation | NOT MEASURED | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |")
+    for m in ("rest_7b", "rest_3b"):
+        for b in ("mmlu", "arc", "gsm_symbolic", "soebench"):
             t = idx.get((m, b, "top5"))
             if t is None or t["status"] == "not_measured":
-                L.append(f"| {m} | {b} | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |")
+                L.append(f"| external | {m} | top5_ablation:{b} | NOT MEASURED | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |")
             else:
                 base = idx[(m, b, "baseline")]
-                L.append(f"| {m} | {b} | {base['image_acc']:.4f} | {t['image_acc']:.4f} | {t['image_acc']-base['image_acc']:+.4f} | {t['n_items']} | measured |")
+                kb, kt = round(base['image_acc']*base['n_items']), round(t['image_acc']*t['n_items'])
+                L.append(f"| external | {m} | top5_ablation:{b} | {base['image_acc']:.4f} | {t['image_acc']:.4f} | {t['image_acc']-base['image_acc']:+.4f} | {kb}/{base['n_items']} -> {kt}/{t['n_items']} ({kt-kb:+d}) | {t['n_items']} | measured |")
     L += ["", "## Controls", "", "| Model | Control | Mean delta | t | n | Status |",
           "|---|---|---|---|---|---|"]
     for r in con:

@@ -1,7 +1,8 @@
-import json
+import json, os
 from collections import Counter
 from pathlib import Path
-OUT = Path(__file__).resolve().parents[2] / "collateral"
+OUT = Path(os.environ.get("REST_COLLATERAL_OUT",
+    Path(__file__).resolve().parents[2] / "collateral"))
 rows = [json.loads(l) for l in (OUT/"manifest.jsonl").read_text().splitlines() if l.strip()]
 pairs = [json.loads(l) for l in (OUT/"pairs.jsonl").read_text().splitlines() if l.strip()]
 problems = []

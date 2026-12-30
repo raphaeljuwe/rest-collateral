@@ -3,16 +3,18 @@
 Generated. Do not edit by hand. Smoke-level at n=32 per benchmark.
 Image-accuracy delta only; text accuracy and RER not interpretable.
 
-| Model | Benchmark | Baseline | Top5 | Delta | n | Status |
-|---|---|---|---|---|---|---|
-| rest_7b | arc | 0.9062 | 0.9062 | +0.0000 | 32 | measured |
-| rest_7b | gsm_symbolic | 0.4062 | 0.3750 | -0.0312 | 32 | measured |
-| rest_7b | mmlu | 0.6875 | 0.6875 | +0.0000 | 32 | measured |
-| rest_7b | soebench | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |
-| rest_3b | arc | 0.8438 | 0.8438 | +0.0000 | 32 | measured |
-| rest_3b | gsm_symbolic | 0.4062 | 0.4062 | +0.0000 | 32 | measured |
-| rest_3b | mmlu | 0.6562 | 0.6562 | +0.0000 | 32 | measured |
-| rest_3b | soebench | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |
+| Set | Model | Intervention | Baseline | Post | Delta | Count change | n | Status |
+|---|---|---|---|---|---|---|---|---|
+| consistent_internal | rest_7b | top5_ablation | NOT MEASURED | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |
+| consistent_internal | rest_3b | top5_ablation | NOT MEASURED | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |
+| external | rest_7b | top5_ablation:mmlu | 0.6875 | 0.6875 | +0.0000 | 22/32 -> 22/32 (+0) | 32 | measured |
+| external | rest_7b | top5_ablation:arc | 0.9062 | 0.9062 | +0.0000 | 29/32 -> 29/32 (+0) | 32 | measured |
+| external | rest_7b | top5_ablation:gsm_symbolic | 0.4062 | 0.3750 | -0.0312 | 13/32 -> 12/32 (-1) | 32 | measured |
+| external | rest_7b | top5_ablation:soebench | NOT MEASURED | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |
+| external | rest_3b | top5_ablation:mmlu | 0.6562 | 0.6562 | +0.0000 | 21/32 -> 21/32 (+0) | 32 | measured |
+| external | rest_3b | top5_ablation:arc | 0.8438 | 0.8438 | +0.0000 | 27/32 -> 27/32 (+0) | 32 | measured |
+| external | rest_3b | top5_ablation:gsm_symbolic | 0.4062 | 0.4062 | +0.0000 | 13/32 -> 13/32 (+0) | 32 | measured |
+| external | rest_3b | top5_ablation:soebench | NOT MEASURED | NOT MEASURED | NOT MEASURED | NOT MEASURED | 0 | not_measured |
 
 ## Controls
 
