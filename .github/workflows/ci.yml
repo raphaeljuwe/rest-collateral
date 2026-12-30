@@ -12,6 +12,8 @@ jobs:
         run: PYTHONPATH=src python3 -m rest_collateral.audit
       - name: Split and OCR audit
         run: PYTHONPATH=src python3 -m rest_collateral.split_audit
+      - name: Split and OCR audit
+        run: PYTHONPATH=src python3 -m rest_collateral.split_audit
       - name: Tests
         run: PYTHONPATH=src python3 -m unittest discover -s tests -v
       - name: Deterministic rebuild
