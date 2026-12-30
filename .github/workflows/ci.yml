@@ -16,4 +16,6 @@ jobs:
         run: |
           PYTHONPATH=src python3 -m rest_collateral.build_manifest
           PYTHONPATH=src python3 -m rest_collateral.table
+          PYTHONPATH=src python3 -m rest_collateral.pairs
+          PYTHONPATH=src python3 -m rest_collateral.stats
           git diff --exit-code collateral/

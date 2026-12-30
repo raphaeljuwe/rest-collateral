@@ -12,3 +12,29 @@ generally? Assets that do not help answer that do not belong here.
 
 Repos: rest-mechinterp produces evidence, rest-collateral audits and
 packages it, crosscircuit evaluates claims.
+
+## Token alignment
+
+Text and image prompts do not share a token sequence: vision tokens replace
+rendered text tokens, so position-by-position alignment between conditions
+does not exist. Interventions therefore patch prompt positions pooled over
+the prompt at the localized site, mlp_out18 for rest_7b and mlp_out27 for
+rest_3b, rather than claiming aligned positions. Prompt token counts per
+condition were not recorded in source artifacts and are marked
+not_measured in pairs.jsonl. The claim supported is pooled prompt-position
+causation, not token-aligned causation.
+
+## Limitations carried from source evidence
+
+- Feature ranking used the flip items later evaluated: split_role is
+  post_hoc, selection circularity is a stated limitation, no held-out claim.
+- Collateral item identities for the 32 items per benchmark were not
+  recorded; denominators are known, identities are not.
+- Collateral text accuracy is far below image accuracy in source records,
+  indicating text-condition scoring mismatch. Image-accuracy delta is the
+  usable internal measure; text accuracy and RER are not interpretable.
+- SoEBENCH collateral and splice quality are NOT MEASURED, never zero.
+- Matched-random control is invalid on magnitude grounds: top features are
+  delta outliers with no comparable features. Labelled invalid_inconclusive.
+- External collateral at n=32 per benchmark is smoke-level.
+- Claim: causal but not item-specific on 7B, null on 3B, necessity null both.
