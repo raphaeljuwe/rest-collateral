@@ -1,0 +1,13 @@
+{
+  "claim": "causal but not item-specific on 7B, null on 3B, necessity null both",
+  "exit_code": 2,
+  "minimality": "unmeasured",
+  "reasons": [
+    "matched-random control invalid on magnitude grounds",
+    "collateral NOT MEASURED: soebench",
+    "consistent-item ablation collateral NOT MEASURED",
+    "7B item-specific component bounded near zero: -0.0010 CI95 [-0.0135, +0.0114]"
+  ],
+  "specificity": "failed on 7B wrong-item control",
+  "verdict": "INCONCLUSIVE"
+}

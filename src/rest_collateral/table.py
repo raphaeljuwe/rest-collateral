@@ -23,6 +23,14 @@ def main():
           "|---|---|---|---|---|---|"]
     for r in con:
         L.append(f"| {r['model']} | {r['control']} | {r['mean_delta']:+.4f} | {r['t_stat']:+.2f} | {r['n_items']} | {r['status']} |")
+    stats = json.loads((OUT / "stats.json").read_text())
+    L += ["", "## Collateral Wilson 95% intervals (n=32, wide by construction)", "",
+          "| Model/benchmark/condition | k/n | p | CI95 |", "|---|---|---|---|"]
+    for key in sorted(stats["collateral_wilson"]):
+        w = stats["collateral_wilson"][key]
+        L.append(f"| {key} | {w['k']}/{w['n']} | {w['p']:.4f} | "
+                 f"[{w['ci95_low']:.4f}, {w['ci95_high']:.4f}] |")
+    L += ["", "SoEBENCH and consistent-item collateral: NOT MEASURED, no interval."]
     L += ["", "Claim: causal but not item-specific on 7B, null on 3B,",
           "necessity null both. Matched-random invalid, not null.", ""]
     text = "\n".join(L)

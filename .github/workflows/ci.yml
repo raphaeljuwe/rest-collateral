@@ -15,7 +15,8 @@ jobs:
       - name: Deterministic rebuild
         run: |
           PYTHONPATH=src python3 -m rest_collateral.build_manifest
-          PYTHONPATH=src python3 -m rest_collateral.table
           PYTHONPATH=src python3 -m rest_collateral.pairs
           PYTHONPATH=src python3 -m rest_collateral.stats
+          PYTHONPATH=src python3 -m rest_collateral.table
+          PYTHONPATH=src python3 -m rest_collateral.verdict; test $? -eq 2
           git diff --exit-code collateral/

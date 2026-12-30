@@ -29,5 +29,24 @@ Image-accuracy delta only; text accuracy and RER not interpretable.
 | rest_3b | sign_flip | +0.0026 | +0.30 | 112 | measured |
 | rest_3b | wrong_item | -0.0036 | -0.46 | 112 | measured |
 
+## Collateral Wilson 95% intervals (n=32, wide by construction)
+
+| Model/benchmark/condition | k/n | p | CI95 |
+|---|---|---|---|
+| rest_3b/arc/baseline | 27/32 | 0.8438 | [0.6825, 0.9314] |
+| rest_3b/arc/top5 | 27/32 | 0.8438 | [0.6825, 0.9314] |
+| rest_3b/gsm_symbolic/baseline | 13/32 | 0.4062 | [0.2552, 0.5774] |
+| rest_3b/gsm_symbolic/top5 | 13/32 | 0.4062 | [0.2552, 0.5774] |
+| rest_3b/mmlu/baseline | 21/32 | 0.6562 | [0.4831, 0.7959] |
+| rest_3b/mmlu/top5 | 21/32 | 0.6562 | [0.4831, 0.7959] |
+| rest_7b/arc/baseline | 29/32 | 0.9062 | [0.7578, 0.9676] |
+| rest_7b/arc/top5 | 29/32 | 0.9062 | [0.7578, 0.9676] |
+| rest_7b/gsm_symbolic/baseline | 13/32 | 0.4062 | [0.2552, 0.5774] |
+| rest_7b/gsm_symbolic/top5 | 12/32 | 0.3750 | [0.2293, 0.5475] |
+| rest_7b/mmlu/baseline | 22/32 | 0.6875 | [0.5143, 0.8205] |
+| rest_7b/mmlu/top5 | 22/32 | 0.6875 | [0.5143, 0.8205] |
+
+SoEBENCH and consistent-item collateral: NOT MEASURED, no interval.
+
 Claim: causal but not item-specific on 7B, null on 3B,
 necessity null both. Matched-random invalid, not null.
