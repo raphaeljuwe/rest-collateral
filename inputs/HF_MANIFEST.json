@@ -1,0 +1,27 @@
+{
+  "hf_dataset": "laurenssam/REST",
+  "counts": {
+    "rest_plus": 1084,
+    "gsm_symbolic": 5000,
+    "mmlu": 11128,
+    "arc": 1168,
+    "soebench": 150
+  },
+  "files": {
+    "rest_plus": "data/rest/items_rest_plus.jsonl",
+    "gsm_symbolic": "data/rest/items_gsm_symbolic.jsonl",
+    "mmlu": "data/rest/items_mmlu.jsonl",
+    "arc": "data/rest/items_arc.jsonl",
+    "soebench": "data/rest/rest_soebench.jsonl"
+  },
+  "snapshot_root": "data/rest/_hf_snapshot",
+  "top_dirs": [
+    ".cache",
+    "REST",
+    "REST+"
+  ],
+  "xet_disabled": true,
+  "json_only": true,
+  "soebench_source": "REST/SoEBench/solutions/puzzle_*.json",
+  "puzzle_count": 150
+}

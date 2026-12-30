@@ -1,0 +1,377 @@
+{
+  "n": 46,
+  "survived": 46,
+  "rate": 1.0,
+  "min_recall": 0.9,
+  "engine": "tesseract psm6",
+  "items": [
+    {
+      "id": "337",
+      "gold": "1290",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 32,
+      "n_ocr_tokens": 32
+    },
+    {
+      "id": "398",
+      "gold": "11",
+      "recall": 0.9821428571428571,
+      "survived": true,
+      "n_src_tokens": 112,
+      "n_ocr_tokens": 111
+    },
+    {
+      "id": "4176",
+      "gold": "684",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 35,
+      "n_ocr_tokens": 35
+    },
+    {
+      "id": "953",
+      "gold": "66",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 51,
+      "n_ocr_tokens": 51
+    },
+    {
+      "id": "105",
+      "gold": "65",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 35,
+      "n_ocr_tokens": 35
+    },
+    {
+      "id": "3569",
+      "gold": "1010",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 41,
+      "n_ocr_tokens": 41
+    },
+    {
+      "id": "330",
+      "gold": "1775",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 30,
+      "n_ocr_tokens": 30
+    },
+    {
+      "id": "4928",
+      "gold": "6250",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 22,
+      "n_ocr_tokens": 22
+    },
+    {
+      "id": "3764",
+      "gold": "397",
+      "recall": 0.9285714285714286,
+      "survived": true,
+      "n_src_tokens": 42,
+      "n_ocr_tokens": 42
+    },
+    {
+      "id": "301",
+      "gold": "5775",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 32,
+      "n_ocr_tokens": 32
+    },
+    {
+      "id": "336",
+      "gold": "700",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 30,
+      "n_ocr_tokens": 30
+    },
+    {
+      "id": "1051",
+      "gold": "1",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 89,
+      "n_ocr_tokens": 89
+    },
+    {
+      "id": "4317",
+      "gold": "88",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 80,
+      "n_ocr_tokens": 80
+    },
+    {
+      "id": "2446",
+      "gold": "66",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 26,
+      "n_ocr_tokens": 26
+    },
+    {
+      "id": "2470",
+      "gold": "792",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 57,
+      "n_ocr_tokens": 57
+    },
+    {
+      "id": "3503",
+      "gold": "24480",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 32,
+      "n_ocr_tokens": 32
+    },
+    {
+      "id": "556",
+      "gold": "60",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 61,
+      "n_ocr_tokens": 61
+    },
+    {
+      "id": "1432",
+      "gold": "80",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 39,
+      "n_ocr_tokens": 39
+    },
+    {
+      "id": "4926",
+      "gold": "486",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 22,
+      "n_ocr_tokens": 22
+    },
+    {
+      "id": "3706",
+      "gold": "134",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 39,
+      "n_ocr_tokens": 39
+    },
+    {
+      "id": "1404",
+      "gold": "530",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 39,
+      "n_ocr_tokens": 39
+    },
+    {
+      "id": "396",
+      "gold": "12",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 112,
+      "n_ocr_tokens": 112
+    },
+    {
+      "id": "1059",
+      "gold": "3",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 89,
+      "n_ocr_tokens": 89
+    },
+    {
+      "id": "4910",
+      "gold": "4096",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 22,
+      "n_ocr_tokens": 22
+    },
+    {
+      "id": "2425",
+      "gold": "44",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 26,
+      "n_ocr_tokens": 26
+    },
+    {
+      "id": "1034",
+      "gold": "738",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 32,
+      "n_ocr_tokens": 32
+    },
+    {
+      "id": "2048",
+      "gold": "597",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 72,
+      "n_ocr_tokens": 72
+    },
+    {
+      "id": "998",
+      "gold": "21",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 51,
+      "n_ocr_tokens": 51
+    },
+    {
+      "id": "954",
+      "gold": "31",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 51,
+      "n_ocr_tokens": 51
+    },
+    {
+      "id": "3594",
+      "gold": "814",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 41,
+      "n_ocr_tokens": 41
+    },
+    {
+      "id": "939",
+      "gold": "221",
+      "recall": 0.95,
+      "survived": true,
+      "n_src_tokens": 40,
+      "n_ocr_tokens": 39
+    },
+    {
+      "id": "962",
+      "gold": "15",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 51,
+      "n_ocr_tokens": 51
+    },
+    {
+      "id": "353",
+      "gold": "9",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 112,
+      "n_ocr_tokens": 112
+    },
+    {
+      "id": "1201",
+      "gold": "8",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 42,
+      "n_ocr_tokens": 42
+    },
+    {
+      "id": "4310",
+      "gold": "62",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 79,
+      "n_ocr_tokens": 79
+    },
+    {
+      "id": "3353",
+      "gold": "129",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 55,
+      "n_ocr_tokens": 55
+    },
+    {
+      "id": "4944",
+      "gold": "9072",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 22,
+      "n_ocr_tokens": 22
+    },
+    {
+      "id": "4328",
+      "gold": "77",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 77,
+      "n_ocr_tokens": 77
+    },
+    {
+      "id": "365",
+      "gold": "16",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 112,
+      "n_ocr_tokens": 112
+    },
+    {
+      "id": "1457",
+      "gold": "31",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 27,
+      "n_ocr_tokens": 27
+    },
+    {
+      "id": "2228",
+      "gold": "25",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 26,
+      "n_ocr_tokens": 26
+    },
+    {
+      "id": "4345",
+      "gold": "75",
+      "recall": 0.935064935064935,
+      "survived": true,
+      "n_src_tokens": 77,
+      "n_ocr_tokens": 77
+    },
+    {
+      "id": "4149",
+      "gold": "63",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 37,
+      "n_ocr_tokens": 37
+    },
+    {
+      "id": "1402",
+      "gold": "45",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 42,
+      "n_ocr_tokens": 42
+    },
+    {
+      "id": "2243",
+      "gold": "15",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 26,
+      "n_ocr_tokens": 26
+    },
+    {
+      "id": "2483",
+      "gold": "588",
+      "recall": 1.0,
+      "survived": true,
+      "n_src_tokens": 57,
+      "n_ocr_tokens": 57
+    }
+  ]
+}
