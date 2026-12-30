@@ -49,9 +49,3 @@ causation, not token-aligned causation.
   CER recorded on 0 items (absent in source, null, never zero-filled),
   token counts uniformly not_measured. Completing CER or token counts
   requires new measurement, not relabelling.
-- Split honesty and OCR/pairs are machine-checked gates
-  (split_audit): zero flip/consistent overlap by item id and item hash,
-  split_role uniformly post_hoc, flip OCR recall at least 0.9 on 158/158,
-  CER recorded on 0 items (absent in source, null, never zero-filled),
-  token counts uniformly not_measured. Completing CER or token counts
-  requires new measurement, not relabelling.
