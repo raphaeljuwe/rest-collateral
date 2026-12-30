@@ -13,6 +13,8 @@ IN, OUT = ROOT / "inputs", ROOT / "collateral"
 FLIP_SOURCES = [
     ("rest_7b", "batch5_items_flip.jsonl", "ocr_7b.json"),
     ("rest_3b", "batch6_3b_items_flip.jsonl", "ocr_3b.json"),
+    ("rest_7b", "batch5_items_consistent.jsonl", None),
+    ("rest_3b", "batch6_3b_items_consistent.jsonl", None),
 ]
 CAUSAL_SOURCES = [("rest_7b", "batch5_causal.json"), ("rest_3b", "batch6_3b_causal.json")]
 CONTROL_SOURCES = [("rest_7b", "batch9_7b_tf_controls.json"),
@@ -25,7 +27,7 @@ def item_hash(row):
 def flip_rows():
     rows = []
     for model, items_f, ocr_f in FLIP_SOURCES:
-        ocr = {str(i["id"]): i for i in json.loads((IN / ocr_f).read_text())["items"]}
+        ocr = ({str(i["id"]): i for i in json.loads((IN / ocr_f).read_text())["items"]} if ocr_f else {})
         for line in (IN / items_f).read_text().splitlines():
             r = json.loads(line)
             o = ocr.get(str(r["id"]), {})

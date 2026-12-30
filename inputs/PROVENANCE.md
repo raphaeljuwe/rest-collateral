@@ -34,3 +34,10 @@ Additional defects found on audit:
   text-condition scoring mismatch suspected; image-accuracy delta usable,
   text accuracy and RER not interpretable
 - Collateral item identities for the 32 per benchmark not recorded
+| batch5_items_consistent.jsonl | 5c294d624200b40642a49557b402369c18909ddf282d90819d8e9a2a4cc9cf3c |
+| batch6_3b_items_consistent.jsonl | 38c2af05f859ebad72a074d220904c2ecf5849a81b0fb5a38e2d5bd114e74e2c |
+
+Correction found on audit: source freeze_table consistent_delta reads
+aggregate per-benchmark image_acc, not consistent items. Consistent-item
+ablation collateral is therefore NOT MEASURED as a distinct quantity.
+The +0.0000 n=32 figure is aggregate benchmark collateral delta.

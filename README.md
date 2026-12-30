@@ -38,3 +38,8 @@ causation, not token-aligned causation.
   delta outliers with no comparable features. Labelled invalid_inconclusive.
 - External collateral at n=32 per benchmark is smoke-level.
 - Claim: causal but not item-specific on 7B, null on 3B, necessity null both.
+- Consistent-item ablation collateral is NOT MEASURED as a distinct
+  quantity. Audit found the source freeze table read aggregate benchmark
+  image_acc under a consistent-item label; the +0.0000 n=32 figure is
+  aggregate benchmark collateral delta. Consistent items are in the
+  manifest as corpus rows; OCR was not measured for them.

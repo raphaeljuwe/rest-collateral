@@ -20,10 +20,15 @@ def audit():
     within = Counter((r["model"], r["item_hash"]) for r in manifest)
     if any(c > 1 for c in within.values()):
         problems.append("duplicate item hash within a model")
-    if any(r["ocr_recall"] is None for r in manifest):
+    flips = [r for r in manifest if r["consistency_label"] == "flip"]
+    if any(r["ocr_recall"] is None for r in flips):
         problems.append("OCR missing for some flip items")
-    if any(not r["ocr_survived"] for r in manifest):
+    if any(not r["ocr_survived"] for r in flips):
         problems.append("OCR below 0.9 recall for some flip items")
+    if counts[("rest_7b", "consistent")] != 295:
+        problems.append("7b consistent count wrong")
+    if counts[("rest_3b", "consistent")] != 152:
+        problems.append("3b consistent count wrong")
     for r in collateral:
         if r["status"] == "measured" and r["n_items"] != 32:
             problems.append(f"bad denominator {r['model']} {r['benchmark']}")

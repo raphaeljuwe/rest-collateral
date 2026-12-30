@@ -12,12 +12,13 @@ def load(n):
 class TestCollateral(unittest.TestCase):
     def test_flip_counts(self):
         m = load("manifest.jsonl")
-        self.assertEqual(sum(r["model"] == "rest_7b" for r in m), 46)
-        self.assertEqual(sum(r["model"] == "rest_3b" for r in m), 112)
+        self.assertEqual(sum(r["model"] == "rest_7b" for r in m), 341)
+        self.assertEqual(sum(r["model"] == "rest_3b" for r in m), 264)
 
     def test_ocr_all_survived(self):
         m = load("manifest.jsonl")
-        self.assertTrue(all(r["ocr_survived"] and r["ocr_recall"] >= 0.9 for r in m))
+        flips = [r for r in m if r["consistency_label"] == "flip"]
+        self.assertTrue(all(r["ocr_survived"] and r["ocr_recall"] >= 0.9 for r in flips))
 
     def test_no_duplicate_hash_within_model(self):
         m = load("manifest.jsonl")
